@@ -21,7 +21,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29449v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29449v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: f92b2ebf-cb3e-4115-ad5c-b01d6861193e) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 9198dfca-de6c-45ee-8cd2-8fb7751bd3c1) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29448v1",
@@ -41,7 +41,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29448v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29448v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: f92b2ebf-cb3e-4115-ad5c-b01d6861193e) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 9198dfca-de6c-45ee-8cd2-8fb7751bd3c1) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29447v1",
@@ -65,7 +65,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29447v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29447v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: f92b2ebf-cb3e-4115-ad5c-b01d6861193e) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 9198dfca-de6c-45ee-8cd2-8fb7751bd3c1) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29444v1",
@@ -90,7 +90,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29444v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29444v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: d89dec84-4561-4fa8-b0f5-3e1cb81d262c) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 112b0718-14f6-4270-ab1f-09cdaae1d2fb) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29445v1",
@@ -114,7 +114,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29445v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29445v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: d89dec84-4561-4fa8-b0f5-3e1cb81d262c) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 112b0718-14f6-4270-ab1f-09cdaae1d2fb) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29446v1",
@@ -139,7 +139,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29446v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29446v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: d89dec84-4561-4fa8-b0f5-3e1cb81d262c) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 112b0718-14f6-4270-ab1f-09cdaae1d2fb) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29443v1",
@@ -159,7 +159,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29443v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29443v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: ae737d45-9b3b-44c4-9746-89c6b243f80c) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: a96e40ca-f086-4893-85ba-1489fd38699c) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29442v1",
@@ -183,7 +183,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29442v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29442v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: ae737d45-9b3b-44c4-9746-89c6b243f80c) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: a96e40ca-f086-4893-85ba-1489fd38699c) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29441v1",
@@ -211,7 +211,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29441v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29441v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: ae737d45-9b3b-44c4-9746-89c6b243f80c) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: a96e40ca-f086-4893-85ba-1489fd38699c) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29435v1",
@@ -232,7 +232,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29435v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29435v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: f5c12d4b-2213-4c13-a086-706534ef33f9) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: e0f477ca-70ac-455b-92b8-6c3b46c4a22f) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29421v1",
@@ -255,7 +255,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29421v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29421v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: f5c12d4b-2213-4c13-a086-706534ef33f9) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: e0f477ca-70ac-455b-92b8-6c3b46c4a22f) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29418v1",
@@ -276,7 +276,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29418v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29418v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: f5c12d4b-2213-4c13-a086-706534ef33f9) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: e0f477ca-70ac-455b-92b8-6c3b46c4a22f) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29413v1",
@@ -300,7 +300,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29413v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29413v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 230d13b4-efe6-45c5-9a8f-63ce6462bef4) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 878b4d1d-68d5-4fd3-9335-8f6af9df33ec) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29408v1",
@@ -333,7 +333,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29408v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29408v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 230d13b4-efe6-45c5-9a8f-63ce6462bef4) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 878b4d1d-68d5-4fd3-9335-8f6af9df33ec) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29397v1",
@@ -362,7 +362,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29397v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29397v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 230d13b4-efe6-45c5-9a8f-63ce6462bef4) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 878b4d1d-68d5-4fd3-9335-8f6af9df33ec) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29393v1",
@@ -389,7 +389,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29393v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29393v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 340feff0-df45-4975-b7cb-659829f5fa1e) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: c9db2c04-1f15-4f4c-bb35-bc5bad637d0a) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29386v1",
@@ -411,7 +411,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29386v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29386v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 340feff0-df45-4975-b7cb-659829f5fa1e) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: c9db2c04-1f15-4f4c-bb35-bc5bad637d0a) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29375v1",
@@ -438,7 +438,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29375v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29375v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 340feff0-df45-4975-b7cb-659829f5fa1e) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: c9db2c04-1f15-4f4c-bb35-bc5bad637d0a) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29373v1",
@@ -464,7 +464,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29373v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29373v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 923d192c-455d-474a-83f2-365c0984fef7) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 36a83334-4883-45ad-95be-91899fd0a8ba) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29367v1",
@@ -496,7 +496,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29367v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29367v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 923d192c-455d-474a-83f2-365c0984fef7) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 36a83334-4883-45ad-95be-91899fd0a8ba) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29356v1",
@@ -523,7 +523,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29356v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29356v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 923d192c-455d-474a-83f2-365c0984fef7) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 36a83334-4883-45ad-95be-91899fd0a8ba) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29343v1",
@@ -544,7 +544,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29343v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29343v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: dd1791cf-6963-4456-abf6-294f502ff362) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: f3ff8ad0-9f99-4bdb-9734-4ac89dda4bd7) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29328v1",
@@ -568,7 +568,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29328v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29328v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: dd1791cf-6963-4456-abf6-294f502ff362) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: f3ff8ad0-9f99-4bdb-9734-4ac89dda4bd7) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29285v1",
@@ -591,7 +591,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29285v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29285v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: dd1791cf-6963-4456-abf6-294f502ff362) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: f3ff8ad0-9f99-4bdb-9734-4ac89dda4bd7) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29278v1",
@@ -613,7 +613,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29278v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29278v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: c102c1db-0ff9-4bf5-89c8-2a0a84848bb3) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: e9d6e809-31c4-42d6-8622-8bfc48ae6487) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29261v1",
@@ -637,7 +637,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29261v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29261v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: c102c1db-0ff9-4bf5-89c8-2a0a84848bb3) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: e9d6e809-31c4-42d6-8622-8bfc48ae6487) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29242v1",
@@ -658,7 +658,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29242v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29242v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: c102c1db-0ff9-4bf5-89c8-2a0a84848bb3) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: e9d6e809-31c4-42d6-8622-8bfc48ae6487) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29238v1",
@@ -693,7 +693,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29238v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29238v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 8be52e6a-c57f-46f8-92c7-492c6a97d5b6) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: f67c9379-779c-4f8d-a2bc-017995e328e2) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29218v1",
@@ -721,7 +721,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29218v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29218v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 8be52e6a-c57f-46f8-92c7-492c6a97d5b6) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: f67c9379-779c-4f8d-a2bc-017995e328e2) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29213v1",
@@ -740,7 +740,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29213v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29213v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 8be52e6a-c57f-46f8-92c7-492c6a97d5b6) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: f67c9379-779c-4f8d-a2bc-017995e328e2) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29210v1",
@@ -772,7 +772,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29210v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29210v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 4dbd3b57-f67a-4200-af99-aa16028a5d55) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: c9801c75-7a96-4da2-bf84-1ee07816a8a1) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29206v1",
@@ -799,7 +799,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29206v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29206v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 4dbd3b57-f67a-4200-af99-aa16028a5d55) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: c9801c75-7a96-4da2-bf84-1ee07816a8a1) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29191v1",
@@ -823,7 +823,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29191v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29191v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 4dbd3b57-f67a-4200-af99-aa16028a5d55) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: c9801c75-7a96-4da2-bf84-1ee07816a8a1) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29190v1",
@@ -845,7 +845,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29190v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29190v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 63cdcdb1-fa64-4c78-b7a1-a07f0cd42da5) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 414989eb-e917-4e1d-9cb3-d80a226d01c6) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29183v1",
@@ -873,7 +873,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29183v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29183v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 63cdcdb1-fa64-4c78-b7a1-a07f0cd42da5) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 414989eb-e917-4e1d-9cb3-d80a226d01c6) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29152v1",
@@ -898,7 +898,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29152v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29152v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 63cdcdb1-fa64-4c78-b7a1-a07f0cd42da5) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 414989eb-e917-4e1d-9cb3-d80a226d01c6) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29147v1",
@@ -919,7 +919,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29147v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29147v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 1a474d68-f65a-406d-a617-155537c2b96e) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 6141ab4d-d2e1-4e56-b96c-ba4afa492376) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29145v1",
@@ -944,7 +944,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29145v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29145v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 1a474d68-f65a-406d-a617-155537c2b96e) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 6141ab4d-d2e1-4e56-b96c-ba4afa492376) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29142v1",
@@ -970,7 +970,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29142v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29142v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 1a474d68-f65a-406d-a617-155537c2b96e) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 6141ab4d-d2e1-4e56-b96c-ba4afa492376) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29130v1",
@@ -992,7 +992,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29130v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29130v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 5c349ab2-7500-4504-b257-4b1743f37e02) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: a4e8f721-74c5-42f0-a9ab-68c054e573b7) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29129v1",
@@ -1011,7 +1011,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29129v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29129v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 5c349ab2-7500-4504-b257-4b1743f37e02) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: a4e8f721-74c5-42f0-a9ab-68c054e573b7) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29123v1",
@@ -1037,7 +1037,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29123v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29123v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 5c349ab2-7500-4504-b257-4b1743f37e02) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: a4e8f721-74c5-42f0-a9ab-68c054e573b7) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29120v1",
@@ -1058,7 +1058,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29120v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29120v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: d18ac75b-a110-4ac6-9372-4e1322a0a987) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 9d397f15-8f60-4ded-b5de-0ee377c4640c) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29117v1",
@@ -1085,7 +1085,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29117v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29117v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: d18ac75b-a110-4ac6-9372-4e1322a0a987) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 9d397f15-8f60-4ded-b5de-0ee377c4640c) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29107v1",
@@ -1111,7 +1111,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29107v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29107v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: d18ac75b-a110-4ac6-9372-4e1322a0a987) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 9d397f15-8f60-4ded-b5de-0ee377c4640c) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29092v1",
@@ -1134,7 +1134,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29092v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29092v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 3f78990f-9305-433b-a559-07ff9bfe25dc) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 0b48e661-944e-4b04-bd77-a4ad50fb6a9c) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29075v1",
@@ -1158,7 +1158,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29075v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29075v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 3f78990f-9305-433b-a559-07ff9bfe25dc) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 0b48e661-944e-4b04-bd77-a4ad50fb6a9c) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29057v1",
@@ -1186,7 +1186,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29057v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29057v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 3f78990f-9305-433b-a559-07ff9bfe25dc) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 0b48e661-944e-4b04-bd77-a4ad50fb6a9c) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29054v1",
@@ -1208,7 +1208,7 @@
       "abs_url": "https://arxiv.org/abs/2612.29054v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29054v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: d95e06bc-86fc-4927-af73-a9ef634feadd) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: e7b58fd3-595f-475f-aff5-4a65268d9ead) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.29015v1",
@@ -1234,10 +1234,10 @@
       "abs_url": "https://arxiv.org/abs/2612.29015v1",
       "pdf_url": "https://arxiv.org/pdf/2612.29015v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: d95e06bc-86fc-4927-af73-a9ef634feadd) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: e7b58fd3-595f-475f-aff5-4a65268d9ead) | type=insufficient_balance_error | code=insufficient_balance_error"
     }
   ],
-  "last_updated": "2026-12-19T02:56:43.307856+00:00",
+  "last_updated": "2026-12-20T02:41:31.019028+00:00",
   "last_error": null,
   "config": {
     "category": "cs.CV",
