@@ -1,6 +1,398 @@
 {
   "papers": [
     {
+      "id": "2612.51199v1",
+      "title_en": "FIRST: Faithful, Interactive, Realistic, Simulation-ready Twins",
+      "title_zh": "",
+      "summary_en": "Interactive digital twins must remain faithful to the captured world, even under physics and object rearrangement. Yet existing methods alter the observed geometry and appearance, leave objects incomplete, or produce physically unstable scenes. We present FIRST, a framework that reconstructs faithful, photorealistic, and simulation-ready indoor digital twins from a single RGB video. Our key idea is to preserve observed surfaces while completing unseen regions consistently with their surroundings. We reconstruct instance-level meshes and Gaussian splats, and build a Structure Graph encoding physical relations between objects. Generative priors complete the unseen geometry, which we refine under observation, contact, and support constraints to obtain complete, physically stable objects. We then jointly fit mesh-anchored Gaussians to real images and geometry-grounded synthesized views, extending the observed appearance consistently to unseen surfaces. On ScanNet++ and Seasoned Place, FIRST outperforms state-of-the-art baselines in instance matching recall and rendering quality while preserving reconstruction fidelity after physics simulation. Object rearrangement tests on Seasoned Place further validate the geometry and appearance of newly revealed surfaces.",
+      "summary_zh": "",
+      "authors": [
+        "Gyeongrak Choe",
+        "Yeonsoo Park",
+        "Jeonghwa Heo",
+        "Jonguk Cheon",
+        "H. Jin Kim",
+        "Youngseok Jang"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "published": "2026-12-31T18:59:55+00:00",
+      "updated": "2026-12-31T18:59:55+00:00",
+      "abs_url": "https://arxiv.org/abs/2612.51199v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51199v1",
+      "translation_status": "translation_error",
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 84497974-068b-48ff-b767-6d1b715ffd59) | type=insufficient_balance_error | code=insufficient_balance_error"
+    },
+    {
+      "id": "2612.51197v1",
+      "title_en": "WorldRW: Consistent Long-Range World Generation by Learning to Read and Write an Online 3D Gaussian Scene",
+      "title_zh": "",
+      "summary_en": "Video world models can turn a single image into a long, camera-controlled exploration, but keeping the generated world consistent as it is extended remains difficult. This requires a memory of what has been generated, yet existing memories either hold no explicit scene or are accumulated from per-frame predictions of limited fidelity, and the errors that enter them early are rarely corrected. A 3D Gaussian scene, in contrast, provides an explicit, dense 3D prior and is differentiably renderable, so revising it can be learned directly from images. Building on this, we present WorldRW, a video world model that uses one consolidated 3D Gaussian scene as its memory and learns to read and write it throughout generation. A feed-forward scene updater writes each generated segment into the scene and revises the earlier content it overlaps. A generator trained in a closed loop reads the scene, taking the layout of the world from it and repairing its local errors instead of reproducing them. The same scene serves as a 3D output that can be explored during generation. Experiments on DL3DV and RealEstate10K show that WorldRW outperforms recent world models in both consistency and realism. The advantage holds on out-of-domain scenes from Mip-NeRF 360 and Tanks and Temples. A distilled four-step student keeps this consistency at 7 fps, and on real video, the updater alone outperforms existing online feed-forward 3D Gaussian reconstruction methods. Together, these results make a revisable 3D Gaussian scene a practical memory for consistent long-range world generation. The project page is available at https://worldrw.github.io/.",
+      "summary_zh": "",
+      "authors": [
+        "Jiahua Dong",
+        "Shuai Tang",
+        "Yu-Xiong Wang"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "published": "2026-12-31T18:59:43+00:00",
+      "updated": "2026-12-31T18:59:43+00:00",
+      "abs_url": "https://arxiv.org/abs/2612.51197v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51197v1",
+      "translation_status": "translation_error",
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 84497974-068b-48ff-b767-6d1b715ffd59) | type=insufficient_balance_error | code=insufficient_balance_error"
+    },
+    {
+      "id": "2612.51179v1",
+      "title_en": "Clio: Long Video Generation with Memory Caching",
+      "title_zh": "",
+      "summary_en": "Long video generation requires models to maintain visual fidelity, temporal coherence, and semantic consistency across many scenes. Diffusion Transformers provide strong generative backbones, but scaling them to long durations remains difficult because full attention over the entire video history is prohibitively expensive. Recent approaches based on neural memories offer a more scalable alternative, yet they can still struggle to retain and reuse relevant information from earlier video segments, leading to degraded coherence over long horizons. Motivated by this gap, We present Clio, a scalable framework for long video generation that enhances neural memories with a caching mechanism. Clio caches compact representations of video context at segment boundaries and retrieves relevant cached memories when generating segments. By integrating these retrieved memories with the online memory state, the model reuses long-range information without attending to all past tokens. Combining local self-attention for short-range visual detail with cached neural memories for long-range consistency, Clio enables efficient long video generation while better preserving temporal and semantic coherence across distant scenes.",
+      "summary_zh": "",
+      "authors": [
+        "Arshia Izadyari",
+        "Alireza Mirrokni",
+        "Sadegh Mohammadian",
+        "Ali Najar",
+        "Ali Behrouz"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "published": "2026-12-31T18:56:41+00:00",
+      "updated": "2026-12-31T18:56:41+00:00",
+      "abs_url": "https://arxiv.org/abs/2612.51179v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51179v1",
+      "translation_status": "translation_error",
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 84497974-068b-48ff-b767-6d1b715ffd59) | type=insufficient_balance_error | code=insufficient_balance_error"
+    },
+    {
+      "id": "2612.51173v1",
+      "title_en": "Low-count Whole-body PET Denoising with a Residual-scaled Diffusion Bridge (ReSPET)",
+      "title_zh": "",
+      "summary_en": "Objective: Low-count positron emission tomography (PET) reduces radiation dose or scan time but degrades image quality and quantification. Many diffusion-based denoisers start sampling from pure Gaussian noise and use the low-count image only as a conditioning input. ReSPET is a residual-scaled diffusion bridge for recovering full-count whole-body PET images: sampling starts from the low-count image itself, and the injected noise is scaled by the pixel-wise residual between the low-count and full-count images, a heuristic proxy for spatially varying degradation. Approach: ReSPET learns the conditional distribution of the full-count image given the low-count image, and sampling starts from the low-count image. We used whole-body $^{18}$F-FDG PET scans of 961 patients from the Ultra-low Dose PET (UDPET) challenge, acquired on two total-body scanners (Quadra and uExplorer). Low-count images (five levels, 1%-25% of full count) were generated from the same acquisition. We trained one 2D coronal model per count level, with patient-level splitting and 177 test patients. ReSPET was compared with U-Net, SwinIR, CycleGAN and the generalized Ornstein-Uhlenbeck bridge (GOUB) using patient-level peak signal-to-noise ratio (PSNR), structural similarity index (SSIM) and normalized mean absolute error (NMAE). Main results: ReSPET achieved the best PSNR, SSIM and NMAE at every count level. At 1%, its PSNR and SSIM were 1.72 dB and 0.019 higher than the strongest baseline (SwinIR), and NMAE was about 24% lower. Margins shrank at higher counts; at 25%, the PSNR difference from U-Net (0.02 dB) was not statistically significant. Significance: ReSPET improved fidelity, mainly at very low counts, with few sampling steps. Quantitative accuracy and lesion detectability were not assessed and need further evaluation before clinical use.",
+      "summary_zh": "",
+      "authors": [
+        "Zibing Wang",
+        "Mojtaba Safari",
+        "Shansong Wang",
+        "Mingzhe Hu",
+        "Xiaofeng Yang"
+      ],
+      "categories": [
+        "physics.med-ph",
+        "cs.CV"
+      ],
+      "published": "2026-12-31T18:55:33+00:00",
+      "updated": "2026-12-31T18:55:33+00:00",
+      "abs_url": "https://arxiv.org/abs/2612.51173v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51173v1",
+      "translation_status": "translation_error",
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 24d36681-4a37-4b81-96f6-2c9171d7b35d) | type=insufficient_balance_error | code=insufficient_balance_error"
+    },
+    {
+      "id": "2612.51139v1",
+      "title_en": "LEGO SAM: Segment Any LEGO Model through Chain of Disassembly",
+      "title_zh": "",
+      "summary_en": "This paper introduces LEGO SAM, the first 3D segmentation framework for partitioning LEGO models into semantic parts. To start, we formulate LEGO segmentation at atom level with our generalized LEGO-Atomizer to bypass ambiguities in brick-level semantics. We then design a training-free Chain-of-Disassembly (CoD) method to segment the atomized LEGO assemblies. Our method jointly leverages visual evidence from a 2D MLLM and structural priors from foundational 3D segmentation models, and takes out well-segmented parts iteratively based on multi-view consistency to reduce occlusion and simplify part relations. Also, we take CoD as a data engine to generate LEGO annotations (1.86M atoms and 67K semantic parts) and take them as supervision to train LEGO SAM Flash, a fast native end-to-end LEGO segmentor, with residual adapters and an atom-level segmentation head. Further, we build LEGO SAM Bench, the first LEGO segmentation benchmark for quantitative evaluation, providing 347K atoms and 6.4K parts for a wide variety of LEGO models, e.g., indoor rooms, animals, buildings, etc. Experiments show that LEGO SAM achieves leading performance, outperforming the strongest baseline by 31.18%, and also facilitates various assembly-aware downstream applications such as semantic-aware instruction generation, text-guided grounding, and object/part retrieval. Our code and dataset will be publicly available.",
+      "summary_zh": "",
+      "authors": [
+        "Jiahao Ge",
+        "Hanyou Zheng",
+        "Runsong Zhu",
+        "Hao Xu",
+        "Chi-Wing Fu"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "published": "2026-12-31T18:49:35+00:00",
+      "updated": "2026-12-31T18:49:35+00:00",
+      "abs_url": "https://arxiv.org/abs/2612.51139v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51139v1",
+      "translation_status": "translation_error",
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 24d36681-4a37-4b81-96f6-2c9171d7b35d) | type=insufficient_balance_error | code=insufficient_balance_error"
+    },
+    {
+      "id": "2612.51122v1",
+      "title_en": "LaFree World Model: Label-Free Pretraining for Action-Conditioned JEPA World Models",
+      "title_zh": "",
+      "summary_en": "World models that plan from images usually need an action label for every step of every episode. LaFreeWM needs labels for only a few: it trains a compact encoder and latent dynamics model end to end on unlabeled video and learns real actions afterwards. An inverse model names the change between two frames with a discrete code, which takes the place of the action and teaches the encoder to keep track of the agent. With labels for 1% of the episodes, LaFreeWM solves 75% of planning tasks across four benchmarks. The LeWM baseline, trained on labeled episodes alone, reaches 64 to 66%, even with all episodes labeled. On PushT, where the agent is small, LaFreeWM more than doubles its success. When every episode has its own background photo, such models learn the photo instead of the agent, and planning fails. A second label-free target, the visible change between two frames, fixes this: on three benchmarks, average success returns close to the level without photos. The model is as compact as LeWM and plans at least 70 times faster than DINO-WM.",
+      "summary_zh": "",
+      "authors": [
+        "Ciem Cornelissen",
+        "Sam Leroux",
+        "Pieter Simoens"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI",
+        "cs.LG"
+      ],
+      "published": "2026-12-31T18:42:34+00:00",
+      "updated": "2026-12-31T18:42:34+00:00",
+      "abs_url": "https://arxiv.org/abs/2612.51122v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51122v1",
+      "translation_status": "translation_error",
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 24d36681-4a37-4b81-96f6-2c9171d7b35d) | type=insufficient_balance_error | code=insufficient_balance_error"
+    },
+    {
+      "id": "2612.51081v1",
+      "title_en": "Post-Training Compression of Triangle Splatting with Geometry-Guided Appearance Coding",
+      "title_zh": "",
+      "summary_en": "Triangle Splatting represents a scene with millions of triangles, and one trained model takes hundreds of megabytes. This paper proposes a codec that compresses a trained model without training images, cameras, or retraining. The geometry is coded first. The encoder and the decoder then build the same octree from the decoded triangles, and the appearance is transformed on this octree, which is never stored. On 13 scenes with one fixed setting, the files are on average 21.2 times smaller than the trained models, at a mean PSNR drop of 0.28 dB. At matched PSNR, the interpolated file sizes are on average 47.7% below those of our image-based JPEG XL baseline. Compared with GoDe, which removes triangles and needs the training images, our files are smaller on 4 scenes, those of GoDe are smaller on 4, and GoDe does not reach the target PSNR on 5. On average, a simpler hierarchical transform that pairs the triangles in Morton order retains 92% of the appearance saving of the octree, and its complete files are only 2.1% larger.",
+      "summary_zh": "",
+      "authors": [
+        "Rezvan Joshaghani",
+        "Steven Cutchin"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.GR"
+      ],
+      "published": "2026-12-31T18:27:18+00:00",
+      "updated": "2026-12-31T18:27:18+00:00",
+      "abs_url": "https://arxiv.org/abs/2612.51081v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51081v1",
+      "translation_status": "translation_error",
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: e9f751eb-e1be-4763-8be5-f362a6be9cd0) | type=insufficient_balance_error | code=insufficient_balance_error"
+    },
+    {
+      "id": "2612.51075v1",
+      "title_en": "CATCH: Conservative Analytic Tile Coverage Hierarchy for Nonlinear 3D Gaussian Splatting",
+      "title_zh": "",
+      "summary_en": "CATCH (Conservative Analytic Tile Coverage Hierarchy) is a training-free method for deciding which image tiles a 3D Gaussian can reach through nonlinear and rolling-shutter cameras. It replaces 3DGUT's 7-point Unscented Transform (UT) so wide-angle fisheye, telephoto, and moving sensors used in autonomous vehicles, drones, and robotics do not lose visible geometry. A 7-point UT can miss the edges of large, peripheral, or moving Gaussians while running extra nonlinear projections on typical splats. Once a tile is discarded early, exact 3D-ray shading cannot recover what was dropped. CATCH reuses the camera derivative already computed for antialiasing on small splats, bounds difficult projections geometrically, and prunes empty tiles using the rays the camera actually samples. Across twelve static 4K SciArt views, CATCH matches its own unpruned reference pixel for pixel in both a research and a production renderer. In the research renderer, it sorts fewer splat-tile pairs than UT (93.67M vs. 94.18M), whose image differs at 25.7M pixels. Under 4K rolling shutter, CATCH matches the swept reference across all 99.53M pixels, while UT omits 2,139,459 splat-tile pairs with a valid hit. These misses come from sampling seven points, not from a slow implementation: speeding UT up left its static images unchanged. CATCH can be both more correct and faster than a highly optimized UT: in the research renderer, against the fastest UT variant we built, it had lower median and p95 frame times in all eight static 4K tests on L40S and A10G GPUs, with 3-12% faster culling and tile emission. We also machine-check 89 algebraic and discrete statements in Lean 4 and test the continuous and floating-point steps separately.",
+      "summary_zh": "",
+      "authors": [
+        "Cosmin Bararu"
+      ],
+      "categories": [
+        "cs.GR",
+        "cs.CV"
+      ],
+      "published": "2026-12-31T18:24:31+00:00",
+      "updated": "2026-12-31T18:24:31+00:00",
+      "abs_url": "https://arxiv.org/abs/2612.51075v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51075v1",
+      "translation_status": "translation_error",
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: e9f751eb-e1be-4763-8be5-f362a6be9cd0) | type=insufficient_balance_error | code=insufficient_balance_error"
+    },
+    {
+      "id": "2612.51073v1",
+      "title_en": "PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments",
+      "title_zh": "",
+      "summary_en": "AI agents are increasingly expected to act as persistent personal stewards rather than single-episode task solvers, yet existing benchmarks either test history-free single-session GUIs or abstract personal life into text and mock APIs. We introduce PersonalOSWorld, an executable benchmark for evaluating persistent personal agents in real computer environments. Built over 46 persistent personal worlds (each seeded with roughly a year of evolving cross-application history across 12+ coupled desktop and web applications), PersonalOSWorld comprises 102 multi-session tasks spanning 4-8 sessions without artificial memory shortcuts. Agents operate directly over real graphical interfaces while interacting with a realistic, non-omniscient user simulator that models clarification, delayed owner availability, and social pressure to bypass standing household or financial rules. Evaluation assesses both partial progress (Subtask Pass Rate) and strict full-task resolution (Overall Pass Rate) under fail-closed authorization and safety vetoes. Across 8 frontier multimodal models, even the strongest system (GPT-6.3 Astra) reaches 64.7% Subtask Pass Rate and only 24.5% Overall Pass Rate, exposing a steep safety-capability cliff where authorization lapses and sycophancy under owner pressure separate trustworthy personal stewards from raw GUI executors.",
+      "summary_zh": "",
+      "authors": [
+        "Zheng Jiang",
+        "Fang Niu",
+        "Deyao Hong",
+        "Yong Yan",
+        "Houde Qian",
+        "Bo Peng",
+        "Huan-ang Gao",
+        "Lifeng Sun"
+      ],
+      "categories": [
+        "cs.CL",
+        "cs.CV"
+      ],
+      "published": "2026-12-31T18:23:48+00:00",
+      "updated": "2026-12-31T18:23:48+00:00",
+      "abs_url": "https://arxiv.org/abs/2612.51073v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51073v1",
+      "translation_status": "translation_error",
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: e9f751eb-e1be-4763-8be5-f362a6be9cd0) | type=insufficient_balance_error | code=insufficient_balance_error"
+    },
+    {
+      "id": "2612.51054v1",
+      "title_en": "PrefixSplat: Shared Level of Detail for Multi-Camera Gaussian Splatting",
+      "title_zh": "",
+      "summary_en": "PrefixSplat is a training-free level-of-detail algorithm for 3D Gaussian splatting. Its goal is to preserve more visible detail at the same rendering budget, using a single scene shared by many cameras, as in autonomous vehicles and drones. Sensor simulation for driving, aerial autonomy, and robotics renders city-scale scenes through wide-angle and telephoto cameras at the same time. Many level-of-detail methods retrain each scene, store separate levels, or apply one scene-wide cutoff. PrefixSplat orders the original splats once per spatial block. Every camera reads from the start of a block and stops where it needs, so the longest request contains all shorter ones. In four-camera tests, PrefixSplat lowered mean perceptual error relative to block-matched PRoGS in all nine combinations of three scenes and three lens groups at equal per-block counts. Sharing one range needed 25.7--29.8% fewer distinct original records than separate per-level copies. Across eight public scenes (57.2M splats), replacing eight fitted coarse splats with sixteen originals raised near-view error by 53--156%; a four-byte lower-convex-hull summary per block guides when upgrading pays off. In offline tests at an equal tile limit, its color-and-coverage rule had lower mean error than screen density, discrete levels, and offline error curves in all 35 eligible conditions. Against screen density, the average reduction was 25.9% on standard scenes and 12.8% on cities. On one NVIDIA L40S at native resolution, one lightweight visibility pass lowered foreground error in all six multi-camera rigs against screen-density selection at matched GPU time (10.1% on average). Eleven synchronized native 4K cameras (91.2M pixels per step) ran at a median 51--52 FPS from one shared scene.",
+      "summary_zh": "",
+      "authors": [
+        "Cosmin Bararu"
+      ],
+      "categories": [
+        "cs.GR",
+        "cs.CV"
+      ],
+      "published": "2026-12-31T18:15:19+00:00",
+      "updated": "2026-12-31T18:15:19+00:00",
+      "abs_url": "https://arxiv.org/abs/2612.51054v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51054v1",
+      "translation_status": "translation_error",
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: ddb10045-1646-44ac-aefa-6f074dba0652) | type=insufficient_balance_error | code=insufficient_balance_error"
+    },
+    {
+      "id": "2612.51029v1",
+      "title_en": "ARISA: Adaptive Residual Image Sampling Architecture for UAV LiDAR Point Cloud Semantic Segmentation Using Multimodality",
+      "title_zh": "",
+      "summary_en": "UAV LiDAR and its co-registered RGB imagery provide geometric structure and complementary appearance cues, respectively. Point-level fusion usually samples the image at one calibrated projection in metric space, but the fusion can misregister a point with an adjacent surface near inter-class boundaries and occlusions. We propose an Adaptive Residual Image-Sampling Architecture, ARISA, for LiDAR point cloud segmentation in which the initial fused RGB image--LiDAR point multimodal feature predicts a bounded offset for a second bilinear read from a shared image feature map. A scalar-weighted residual update integrates the new feature without another image-encoder pass. ARISA is a lightweight model that attains foreground mIoUs of 0.784 on UAVScenes and 0.705 on simulated SynDrone. Test-time interventions and boundary-distance analysis show that ARISA uses its point-specific offsets most discriminatively near semantic boundaries.",
+      "summary_zh": "",
+      "authors": [
+        "Saqib Alam Ansari",
+        "Jaya Sreevalsan-Nair",
+        "Atef Abdrabou"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "published": "2026-12-31T18:06:40+00:00",
+      "updated": "2026-12-31T18:06:40+00:00",
+      "abs_url": "https://arxiv.org/abs/2612.51029v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51029v1",
+      "translation_status": "translation_error",
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: ddb10045-1646-44ac-aefa-6f074dba0652) | type=insufficient_balance_error | code=insufficient_balance_error"
+    },
+    {
+      "id": "2612.51021v1",
+      "title_en": "CFG-DAgger: Learning from Corrections, Steering Away from Mistakes",
+      "title_zh": "",
+      "summary_en": "Vision-language-action (VLA) flow policies fine-tuned by imitation drift into uncovered states. Interactive methods like HG-DAgger imitate expert corrections while discarding failed autonomous rollouts, whereas critic-based methods like RECAP retain failures at the cost of critic overhead and noisy advantage labels under high failure rates. We show that teleoperation-free failed rollouts yield nearly free gains when expert corrections are scarce. Our \\collection{} protocol marks a pre-failure branch point on every failure to extract a local negative deviation, reserving teleoperated corrections for a chosen fraction. \\method{} conditions one critic-free flow policy on a binary positive/negative label with dropout, using classifier-free guidance at test time to steer actions away from failures. Theoretically, we prove that unconditional guidance points in the same flow-velocity direction as negative guidance (damped where positive data dominates), and that test-time gain depends on how much failure probability the positive policy still retains. Across seven RoboTwin tasks at fixed guidance scale 2.0, failed rollouts alone (0\\% teleoperation) lift \\method{} by +7.50pp over SFT, mainly on early-error tasks. At 25\\% teleoperation, expanding failures beyond 1:1 pairing raises mean success from 75.29\\% to 78.14\\%, beating HG-DAgger (71.79\\%) and RECAP (70.14\\%). At the 100\\% teleoperation ceiling, this residual failure probability nearly vanishes and \\method{} matches HG-DAgger (87.86\\% vs.\\ 87.29\\%), where single-branch imitation suffices. On three physical dual-arm tasks (12.5\\% teleoperation), \\method{} mirrors this trend, reaching 66.7\\% mean success vs.\\ 53.3\\% for HG-DAgger and 46.7\\% for RECAP.",
+      "summary_zh": "",
+      "authors": [
+        "Xi Zhang",
+        "Caicheng Wang",
+        "Ziyuan Qin",
+        "Shuo Li",
+        "Zipeng Ye",
+        "Jie Hu"
+      ],
+      "categories": [
+        "cs.RO",
+        "cs.CV"
+      ],
+      "published": "2026-12-31T18:02:38+00:00",
+      "updated": "2026-12-31T18:02:38+00:00",
+      "abs_url": "https://arxiv.org/abs/2612.51021v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51021v1",
+      "translation_status": "translation_error",
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: ddb10045-1646-44ac-aefa-6f074dba0652) | type=insufficient_balance_error | code=insufficient_balance_error"
+    },
+    {
+      "id": "2612.51009v1",
+      "title_en": "SLIDE: Semantic Layout Information Decodability and Evolution in Vision-Language Models for Document Understanding",
+      "title_zh": "",
+      "summary_en": "Despite the growing capabilities of Vision-Language Models (VLMs) in document understanding, how they internally represent document layout remains poorly understood. We investigate the layer-wise decodability of geometric and logical layout information across all core modules of three VLMs using dense, question-independent linear probing at the individual patch level on DocLayNet and PubLayNet. Our results reveal distinct representational dynamics: geometric components become decodable from early vision encoder layers, whereas most logical components reach peak decodability in intermediate language model layers. Logical components exhibiting consistent visual and spatial patterns constitute notable exceptions to this dichotomy. We further investigate layout signals under visual and spatial perturbations, revealing distinct sensitivities across modules and suggesting different underlying representational cues. As a complementary study, we use sparse autoencoders to investigate whether small sets of latent features can be associated with specific layout signals. Through targeted activation interventions, we identify small sets of latent features whose activations can be modulated to steer layout probe logits toward specific layout classes. Together, these findings provide insights into the internal organization, representational dynamics, and steerability of semantic layout signals in VLMs. They lay the groundwork for further interpretability studies in visual document understanding and could inform the design of more layout-aware architectures and targeted layout-level interventions.",
+      "summary_zh": "",
+      "authors": [
+        "Rayane Bencharef",
+        "Mohamed Cheriet"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "published": "2026-12-31T17:56:47+00:00",
+      "updated": "2026-12-31T17:56:47+00:00",
+      "abs_url": "https://arxiv.org/abs/2612.51009v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51009v1",
+      "translation_status": "translation_error",
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 70f2279e-5266-4cbd-adda-3b0354165925) | type=insufficient_balance_error | code=insufficient_balance_error"
+    },
+    {
+      "id": "2612.51007v1",
+      "title_en": "Houston, We Have a Maybe: Reliable And Resource-Aware Uncertainty In Orbit",
+      "title_zh": "",
+      "summary_en": "Satellites increasingly run deep networks onboard, yet these models cannot tell when their own predictions are wrong. Uncertainty quantification (UQ) can flag such errors, but most methods multiply inference cost, while onboard compute, energy, and processing time are constrained by the mission. We introduce a deployment-oriented framework that evaluates UQ methods jointly on uncertainty quality and measured onboard cost, and retains those that preserve task performance within a mission budget. We apply it to cloud segmentation of thermal infrared imagery from a commercial satellite constellation, comparing eight UQ methods on a Jetson Xavier NX across PyTorch and TensorRT FP32/FP16 backends. Within this framework, we adapt the evidential transformation network (ETN) to dense prediction and find that it gives the best error detection of all methods (AUROC 0.88, against 0.83 for the next best) at less than half the latency of that runner-up. Finally, we demonstrate that selected UQ methods can identify difficult samples for active fine-tuning, with gains over random selection. In our cloud segmentation use case, these include samples with low surface-cloud radiance contrast or from cold regions. Our findings show that trustworthy uncertainty is affordable on flight-class hardware, paving the way for more autonomous and reliable Earth-observation missions.",
+      "summary_zh": "",
+      "authors": [
+        "Alexis Apostolakis",
+        "Georgios Athanasiou",
+        "Simon Vellas",
+        "Vasileios Botsos",
+        "Matthias Rötzer",
+        "Niklas Wölki",
+        "Pavlos Demetriou",
+        "Ioannis Papoutsis"
+      ],
+      "categories": [
+        "cs.CV",
+        "eess.IV"
+      ],
+      "published": "2026-12-31T17:54:48+00:00",
+      "updated": "2026-12-31T17:54:48+00:00",
+      "abs_url": "https://arxiv.org/abs/2612.51007v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51007v1",
+      "translation_status": "translation_error",
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 70f2279e-5266-4cbd-adda-3b0354165925) | type=insufficient_balance_error | code=insufficient_balance_error"
+    },
+    {
+      "id": "2612.51005v1",
+      "title_en": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
+      "title_zh": "",
+      "summary_en": "Digital pathology has the potential to transform clinical practice by enabling quantitative, reproducible characterization of tissue architecture from hematoxylin and eosin (H&E) stained whole-slide images (WSIs). However, progress in semantic segmentation -- a key step for many downstream analyses -- has been limited by the scarcity of large, densely annotated, and expertly curated datasets. This limitation is particularly acute in pancreatic ductal adenocarcinoma (PDAC), a highly lethal cancer type where accurate characterization of tumor architecture is critical for understanding disease progression and informing clinical workflows and decision-making. We introduce DeepSeg Human-Curated PDAC (DHCP), the first large-scale, multi-class, expert-curated segmentation dataset for PDAC histology. DHCP comprises 223 WSIs from 168 patients, drawn from the publicly available CPTAC-PDA cohort and a neoadjuvant-treated cohort, and is released as 75,519 non-overlapping 1024x1024 tiles with pixel-level labels for tumor, artery, vessel, nerve, and additional tissue classes, totaling 144,474 annotated structures. To enable exhaustive annotation at WSI scale, we developed a human-in-the-loop pipeline that combines automated segmentation with expert-guided refinement. Using DHCP, we benchmark a representative set of segmentation models, including U-Net, DeepLabV3+, SegFormer, and SwinUNet, as well as two foundation models: the medical foundation model MedSAM2, evaluated under both prompt-free and point-prompt settings, and the pathology-specific foundation model PathSegmentor. Upon publication, we will release the dataset, patient-level splits, baseline models, and evaluation code to support research in WSI segmentation and advance computational pathology.",
+      "summary_zh": "",
+      "authors": [
+        "Xin Xing",
+        "William Gasper",
+        "Zhikai Chi",
+        "Megan B. Wachsmann",
+        "Matteo Ligorio",
+        "Dario Ghersi"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.LG"
+      ],
+      "published": "2026-12-31T17:54:14+00:00",
+      "updated": "2026-12-31T17:54:14+00:00",
+      "abs_url": "https://arxiv.org/abs/2612.51005v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.51005v1",
+      "translation_status": "translation_error",
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 70f2279e-5266-4cbd-adda-3b0354165925) | type=insufficient_balance_error | code=insufficient_balance_error"
+    },
+    {
+      "id": "2612.50987v1",
+      "title_en": "From Pixels to Features: Rethinking Visual Compression for Multimodal Embeddings",
+      "title_zh": "",
+      "summary_en": "Multimodal embedding models encode images, text, and documents into a shared space, but long visual sequences impose substantial encoding costs. Pruning methods that require attention maps, class tokens, or a paired retrieval query restrict compression to particular architectures or input configurations. We analyze visual redundancy across pixel and feature spaces and show that local token structure and cross-layer information transfer shape embedding stability. These findings motivate DuaCE, a training-free method that combines adaptive image resolution with local feature summaries and complementary token selection under one final visual-token budget. The pixel stage adjusts resolution to image detail before contextual encoding, so redundancy is reduced before visual information mixes across regions. The feature stage weights regional features along their leading local direction and retains complementary original tokens to preserve details that aggregation can obscure. Both stages operate on the current input and frozen features, without attention maps, class-token scores, or access to the opposite retrieval input. Experiments on MMEBv2 subsets demonstrate a better balance between token reduction and embedding accuracy across visual retrieval, localization, question answering, and document tasks.",
+      "summary_zh": "",
+      "authors": [
+        "Hongli Wen",
+        "Zhinan Xie",
+        "Xing Lan",
+        "Qinghao Hu",
+        "Jian Cheng",
+        "Peisong Wang"
+      ],
+      "categories": [
+        "cs.CV",
+        "cs.AI"
+      ],
+      "published": "2026-12-31T17:46:29+00:00",
+      "updated": "2026-12-31T17:46:29+00:00",
+      "abs_url": "https://arxiv.org/abs/2612.50987v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50987v1",
+      "translation_status": "translation_error",
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 1a845477-1f76-42b1-a267-00eb81ffda88) | type=insufficient_balance_error | code=insufficient_balance_error"
+    },
+    {
+      "id": "2612.50970v1",
+      "title_en": "Forgedit-XL: Selective Cross-Attention Forgetting from Noised Latents for Text-Guided Image Editing",
+      "title_zh": "",
+      "summary_en": "Text-guided image editing requires modifying an input image according to complex textual instructions while faithfully preserving unedited regions and subject identity. In this paper, we present \\textbf{Forgedit-XL}, a unified diffusion editing framework built on Stable Diffusion XL (SDXL) that resolves the tension between reconstruction fidelity and editability. Rather than fine-tuning the full denoising backbone or sampling from uninformative Gaussian noise, Forgedit-XL learns lightweight reference cross-attention projections across all cross-attention layers of a frozen SDXL UNet, then applies selective cross-attention forgetting at inference by pruning deep intermediate blocks while retaining asymmetric weights across shallow encoder and decoder layers. During reverse diffusion, trajectories are initialized from a noised latent of the source image to anchor spatial layout and steered via per-token vector interpolation between source and target text embeddings. Comprehensive evaluations on TEdBench demonstrate that Forgedit-XL delivers faithful identity retention, precise prompt adherence across various image editing tasks.",
+      "summary_zh": "",
+      "authors": [
+        "Shansi Han",
+        "Richard Qi",
+        "Chongji Chang"
+      ],
+      "categories": [
+        "cs.CV"
+      ],
+      "published": "2026-12-31T17:36:48+00:00",
+      "updated": "2026-12-31T17:36:48+00:00",
+      "abs_url": "https://arxiv.org/abs/2612.50970v1",
+      "pdf_url": "https://arxiv.org/pdf/2612.50970v1",
+      "translation_status": "translation_error",
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 1a845477-1f76-42b1-a267-00eb81ffda88) | type=insufficient_balance_error | code=insufficient_balance_error"
+    },
+    {
       "id": "2612.50937v1",
       "title_en": "Reversed Action Effects in Driving World Models",
       "title_zh": "",
@@ -19,7 +411,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50937v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50937v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 982d44b0-08e9-4d74-8f87-3c91365c929a) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 1a845477-1f76-42b1-a267-00eb81ffda88) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50892v1",
@@ -42,7 +434,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50892v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50892v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 982d44b0-08e9-4d74-8f87-3c91365c929a) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 467acbff-f3bb-4ea9-91a6-e8e34f9402d9) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50884v1",
@@ -61,7 +453,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50884v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50884v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 982d44b0-08e9-4d74-8f87-3c91365c929a) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 467acbff-f3bb-4ea9-91a6-e8e34f9402d9) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50882v1",
@@ -84,7 +476,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50882v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50882v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 948926b4-d882-495d-a925-fb636f0c4ec5) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 467acbff-f3bb-4ea9-91a6-e8e34f9402d9) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50875v1",
@@ -108,7 +500,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50875v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50875v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 948926b4-d882-495d-a925-fb636f0c4ec5) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: b598d0cd-4923-4467-b12f-88c2b87eadac) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50873v1",
@@ -130,7 +522,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50873v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50873v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 948926b4-d882-495d-a925-fb636f0c4ec5) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: b598d0cd-4923-4467-b12f-88c2b87eadac) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50864v1",
@@ -149,7 +541,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50864v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50864v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 5f57958a-5086-4a33-8c99-7f3c09a3771d) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: b598d0cd-4923-4467-b12f-88c2b87eadac) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50862v1",
@@ -173,7 +565,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50862v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50862v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 5f57958a-5086-4a33-8c99-7f3c09a3771d) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 1846bdbd-af01-4605-a419-2396c2431e3b) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50856v1",
@@ -196,7 +588,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50856v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50856v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 5f57958a-5086-4a33-8c99-7f3c09a3771d) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 1846bdbd-af01-4605-a419-2396c2431e3b) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50817v1",
@@ -218,7 +610,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50817v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50817v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 2d03a29e-f8c2-40b9-9543-ee4269755ffd) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 1846bdbd-af01-4605-a419-2396c2431e3b) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50803v1",
@@ -246,7 +638,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50803v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50803v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 2d03a29e-f8c2-40b9-9543-ee4269755ffd) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: aa0a88a1-7f57-4fca-9ee7-d41b19604874) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50800v1",
@@ -268,7 +660,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50800v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50800v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 2d03a29e-f8c2-40b9-9543-ee4269755ffd) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: aa0a88a1-7f57-4fca-9ee7-d41b19604874) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50796v1",
@@ -289,7 +681,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50796v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50796v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 5854d7f1-1aa2-47c6-a007-8eb341b51520) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: aa0a88a1-7f57-4fca-9ee7-d41b19604874) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50793v1",
@@ -312,7 +704,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50793v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50793v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 5854d7f1-1aa2-47c6-a007-8eb341b51520) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 34c9e17e-e55b-4c9e-bb46-b1f53055f372) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50785v1",
@@ -336,7 +728,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50785v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50785v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 5854d7f1-1aa2-47c6-a007-8eb341b51520) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 34c9e17e-e55b-4c9e-bb46-b1f53055f372) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50769v1",
@@ -358,7 +750,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50769v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50769v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 660c3d79-24a3-446f-a53c-ed587ec06346) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 34c9e17e-e55b-4c9e-bb46-b1f53055f372) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50699v1",
@@ -381,7 +773,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50699v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50699v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 660c3d79-24a3-446f-a53c-ed587ec06346) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: e625d996-6cb6-463e-83cd-4b50bb5c1243) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50694v1",
@@ -403,7 +795,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50694v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50694v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 660c3d79-24a3-446f-a53c-ed587ec06346) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: e625d996-6cb6-463e-83cd-4b50bb5c1243) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50682v1",
@@ -428,7 +820,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50682v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50682v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 6a216fa8-f51d-4e89-a132-071f5fbac297) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: e625d996-6cb6-463e-83cd-4b50bb5c1243) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50583v1",
@@ -458,7 +850,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50583v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50583v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 6a216fa8-f51d-4e89-a132-071f5fbac297) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 81db164d-d7af-4645-b5c7-675e66695433) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50580v1",
@@ -484,7 +876,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50580v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50580v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 6a216fa8-f51d-4e89-a132-071f5fbac297) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 81db164d-d7af-4645-b5c7-675e66695433) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50554v1",
@@ -510,7 +902,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50554v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50554v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 9f565fd2-67ae-400c-9617-20a5f7782308) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 81db164d-d7af-4645-b5c7-675e66695433) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50547v1",
@@ -536,7 +928,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50547v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50547v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 9f565fd2-67ae-400c-9617-20a5f7782308) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: efa832ba-64dc-46aa-b7bc-b7a2b41882df) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50504v1",
@@ -561,7 +953,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50504v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50504v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 9f565fd2-67ae-400c-9617-20a5f7782308) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: efa832ba-64dc-46aa-b7bc-b7a2b41882df) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50501v1",
@@ -592,7 +984,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50501v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50501v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 20d008f4-be95-445f-a651-45d62eeaa197) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: efa832ba-64dc-46aa-b7bc-b7a2b41882df) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50450v1",
@@ -614,7 +1006,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50450v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50450v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 20d008f4-be95-445f-a651-45d62eeaa197) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: a0ebd056-0f79-4297-82cf-8ca69ecfb208) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50442v1",
@@ -638,7 +1030,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50442v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50442v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 20d008f4-be95-445f-a651-45d62eeaa197) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: a0ebd056-0f79-4297-82cf-8ca69ecfb208) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50407v1",
@@ -660,7 +1052,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50407v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50407v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: fffcf427-828f-497a-a31b-97f2459d2e30) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: a0ebd056-0f79-4297-82cf-8ca69ecfb208) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50404v1",
@@ -679,7 +1071,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50404v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50404v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: fffcf427-828f-497a-a31b-97f2459d2e30) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 097680c7-26af-4838-a713-4a2d1c94f66f) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50392v1",
@@ -702,7 +1094,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50392v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50392v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: fffcf427-828f-497a-a31b-97f2459d2e30) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 097680c7-26af-4838-a713-4a2d1c94f66f) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50339v1",
@@ -725,7 +1117,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50339v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50339v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: ce4f94c1-3c12-4213-857b-b104358301b8) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 097680c7-26af-4838-a713-4a2d1c94f66f) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50330v1",
@@ -745,7 +1137,7 @@
       "abs_url": "https://arxiv.org/abs/2612.50330v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50330v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: ce4f94c1-3c12-4213-857b-b104358301b8) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: ed8bd484-8d1e-4f45-8e05-70e2ac54444f) | type=insufficient_balance_error | code=insufficient_balance_error"
     },
     {
       "id": "2612.50326v1",
@@ -770,463 +1162,10 @@
       "abs_url": "https://arxiv.org/abs/2612.50326v1",
       "pdf_url": "https://arxiv.org/pdf/2612.50326v1",
       "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: ce4f94c1-3c12-4213-857b-b104358301b8) | type=insufficient_balance_error | code=insufficient_balance_error"
-    },
-    {
-      "id": "2612.50315v1",
-      "title_en": "Words as Prototypes: Learning, Localizing, and Explaining Named Visual Concepts",
-      "title_zh": "",
-      "summary_en": "No existing family of interpretable vision models combines three properties, namely localizing its evidence, explaining in words, and accepting any text as a query. Prototype networks point to the image regions behind a decision, but their prototypes are unnamed. Concept bottlenecks explain in words, but rarely say where a concept is. Grounding models localize any text, but do not explain their output in words. We introduce ProtoLang, a model whose prototypes are words. A learned grounding function maps the CLIP embedding of each word into the patch space of a DINOv2 backbone, so every word gets its own activation map and any text, up to a whole referring expression, can be queried in the same way. ProtoLang learns from caption words alone, with no boxes, masks, class labels or curated concept lists. Since each word is scored by its few most activated patches, the model can raise the words of an image's captions only by finding the patches that show them, so localization emerges from training. On zero-shot referring segmentation, ProtoLang matches a point-supervised grounder, and on Broden its maps localize named concepts better than concept-explanation methods built on CLIP. On CUB-200, its words form a concept bottleneck that is more accurate than a spatial one on the same backbone and relies on the regions its maps highlight. ProtoLang thus offers a single representation that names what an image contains, shows where each name applies, and accepts any text as a query.",
-      "summary_zh": "",
-      "authors": [
-        "Andrzej Bedychaj",
-        "Piotr Wójcik",
-        "Kacper Jurek",
-        "Marcin Przewięźlikowski",
-        "Jacek Tabor",
-        "Marek Śmieja"
-      ],
-      "categories": [
-        "cs.LG",
-        "cs.CV"
-      ],
-      "published": "2026-12-31T11:57:20+00:00",
-      "updated": "2026-12-31T11:57:20+00:00",
-      "abs_url": "https://arxiv.org/abs/2612.50315v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50315v1",
-      "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 793e715a-5b6b-4304-b0f6-cc3c55e35aa2) | type=insufficient_balance_error | code=insufficient_balance_error"
-    },
-    {
-      "id": "2612.50313v1",
-      "title_en": "ShadowFiend: HDR Lighting Tokens for Shadow-Consistent Vehicle Insertion in Driving Videos",
-      "title_zh": "",
-      "summary_en": "Inserting vehicles into real driving videos offers a controllable way to create test scenarios, yet an inserted vehicle looks real only if it is lit like its surroundings and casts a shadow that agrees with the scene. A cast shadow is determined by three factors: the light, the occluder, and the surface that receives it. A video generation model already observes the receiving surface in the source video, and a reconstructed 3D asset supplies the occluder, but the light is never given explicitly. We present ShadowFiend, which supplies this missing factor. Given a vehicle rendered into the scene along a 3D trajectory, ShadowFiend conditions a video diffusion model on HDR lighting tokens estimated from the video, so that the vehicle is shaded and casts shadows as the scene's light dictates. We learn this from pairs of re-inserted vehicles, which lack shadows, and the corresponding real footage, while preserving the identity of the inserted vehicle. We further introduce ShadowFiend-Bench for evaluating lighting and shadow harmonization in driving videos across sunny, cloudy, and nighttime conditions. ShadowFiend outperforms seven baselines in vehicle appearance and cast-shadow quality, and its edited videos yield the highest downstream detection accuracy. We would release our source code.",
-      "summary_zh": "",
-      "authors": [
-        "Yuhan Ai",
-        "Rui Huang",
-        "Yaqi Chen",
-        "Xizhe Zhang",
-        "Yiyuan Liang",
-        "Yang Xiao",
-        "Honglin Li",
-        "Tao Chen",
-        "Zhennan Wu",
-        "Ziteng Cui"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "published": "2026-12-31T11:56:09+00:00",
-      "updated": "2026-12-31T11:56:09+00:00",
-      "abs_url": "https://arxiv.org/abs/2612.50313v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50313v1",
-      "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 793e715a-5b6b-4304-b0f6-cc3c55e35aa2) | type=insufficient_balance_error | code=insufficient_balance_error"
-    },
-    {
-      "id": "2612.50290v1",
-      "title_en": "From Adjacency to Similarity: Mitigating Periodic Weak Spots in Compressed Sparse Attention Indexers",
-      "title_zh": "",
-      "summary_en": "Recent large language models (LLMs) use sparse attention for efficient long-context inference, with lightweight indexers selecting relevant keys for each query. Compressing adjacent keys into a single index key further reduces indexing cost, but it might introduce periodic weak spots: model performance can vary systematically as critical information shifts within a chunk and degrade substantially near chunk ends. We hypothesize that signal dilution accounts for this phenomenon and derive two-sided bounds relating within-group logit variance to signal dilution. To mitigate periodic weak spots, we introduce Spark-Regroup, which groups keys by query-aware similarity rather than positional adjacency. Spark-Regroup employs nested temporal and feature-space bisections to construct equal-sized groups within fully visible query--key rectangles, allowing groups to span original chunk boundaries. We evaluate Spark-Regroup against contiguous chunking using a training-free sparse-attention adaptation of Qwen3.6-35B-A3B. In a needle-in-a-haystack evaluation at a context length of 256K tokens, the contiguous baseline yields a best-to-worst phase gap of 28.71 percentage points, compared with 0.78 for Spark-Regroup. Overall, our results show that grouping keys by query-aware similarity mitigates periodic weak spots in compressed sparse attention indexers.",
-      "summary_zh": "",
-      "authors": [
-        "Zecheng Tang",
-        "Peijie Diao",
-        "Jiaye Fu",
-        "Xinyao Rao",
-        "Liuxuan Sun",
-        "Minjun Yu",
-        "Qiu Shen",
-        "Wei Li"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "published": "2026-12-31T11:42:17+00:00",
-      "updated": "2026-12-31T11:42:17+00:00",
-      "abs_url": "https://arxiv.org/abs/2612.50290v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50290v1",
-      "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 793e715a-5b6b-4304-b0f6-cc3c55e35aa2) | type=insufficient_balance_error | code=insufficient_balance_error"
-    },
-    {
-      "id": "2612.50277v1",
-      "title_en": "Delineating Metropolitan Areas from Nighttime Light Imagery via Temporally Persistent Activity Segmentation",
-      "title_zh": "",
-      "summary_en": "Delineating metropolitan areas is a central task in urban economics because labor markets often extend beyond administrative boundaries. Where commuting data are scarce, monthly nighttime light imagery helps trace economic activity. The challenge is to distinguish persistent spatial patterns from fluctuations in brightness. We introduce Temporally Persistent Activity Segmentation (TPAS), a self-supervised method that couples cross-month prediction with spatial consensus. By predicting brightness in unseen months, TPAS learns recurring patterns of activity. Aligning features across complementary sets of months helps preserve urban edges. We compare TPAS with alternative methods across multiple years in mainland China, using classical urban economic theories to evaluate the resulting metropolitan boundaries and centers. Tests on geographically held-out imagery evaluate the learned features, while ablations isolate the contribution of each mechanism. We show how the resulting maps can help local governments coordinate transit across cities, allocate healthcare resources, and choose locations for emergency supply centers.",
-      "summary_zh": "",
-      "authors": [
-        "Longhua Zou",
-        "Yunxi Qiu"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "published": "2026-12-31T11:28:30+00:00",
-      "updated": "2026-12-31T11:28:30+00:00",
-      "abs_url": "https://arxiv.org/abs/2612.50277v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50277v1",
-      "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: b26cd26c-e4df-4e0e-8de5-49206ba2b495) | type=insufficient_balance_error | code=insufficient_balance_error"
-    },
-    {
-      "id": "2612.50274v1",
-      "title_en": "TwinRecon: Unposed Generative Reconstruction via Coupled Shape-Pointmap Diffusion",
-      "title_zh": "",
-      "summary_en": "Reconstructing 3D objects from sparse, unposed multi-view images requires accurate camera pose recovery grounded in visible pixels and global generative priors to complete unobserved regions. Recent hybrid pipelines condition 3D diffusion models on features extracted from unposed, feed-forward reconstructors. However, treating dense 2D-3D correspondences as decoupled, static conditions leads to inherent coordinate inconsistencies. This separation necessitates brittle, multi-stage alignment processes and precludes deep spatial synchronization between the estimated poses and the generated geometry. We introduce TwinRecon, a generative framework that reformulates sparse, unposed 3D reconstruction as the joint diffusion of 3D canonical geometry and dense pixel-aligned pointmaps. By explicitly modeling view-dependent observations and 3D generation within a shared canonical space, TwinRecon enables a mutually reinforcing generation process. We achieve this via a dual-branch Diffusion Transformer (DiT) equipped with shared self-attention and modality-specific conditioning. Throughout the denoising trajectory, pointmaps anchor the geometry to localized pixel-level evidence, while the global 3D geometry prior provides structural coherence and enforces cross-view consistency. This coupled evolution ensures the recovered geometry is precisely synchronized with the input pixels, yielding robust camera pose recovery via standard PnP optimization. Extensive experiments on OmniObject3D and Dora-bench demonstrate that TwinRecon establishes a new state-of-the-art in both geometric fidelity and pose accuracy. Furthermore, our generated pointmaps serve as a robust primitive for downstream graphics tasks, enabling seamless texture baking and instance-level scene composition from in-the-wild inputs.",
-      "summary_zh": "",
-      "authors": [
-        "Jinjian Zhao",
-        "Jiahao Chang",
-        "Yushuang Wu",
-        "Xianzu Wu",
-        "Yan-Pei Cao",
-        "Zi-Xin Zou",
-        "Xiaoguang Han"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "published": "2026-12-31T11:26:20+00:00",
-      "updated": "2026-12-31T11:26:20+00:00",
-      "abs_url": "https://arxiv.org/abs/2612.50274v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50274v1",
-      "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: b26cd26c-e4df-4e0e-8de5-49206ba2b495) | type=insufficient_balance_error | code=insufficient_balance_error"
-    },
-    {
-      "id": "2612.50256v1",
-      "title_en": "A Multiclass Dataset For Coronary Artery Segmentation With Segment-Level Anatomical Labels",
-      "title_zh": "",
-      "summary_en": "Open-access coronary artery segmentation datasets often lack anatomical fidelity, exhibiting lumen discontinuities and missing clinically standardized regional labeling. These characteristics limit their utility for segment-specific reporting and hemodynamic simulations. We present the MACS-18 (Multiclass Anatomical Coronary Segmentation 18-segment) dataset, which provides continuous, topologically accurate lumen re-annotations for 40 coronary computed tomography angiography (CCTA) volumes from the ASOCA cohort. Ground truth labels were refined to ensure uninterrupted vessel connectivity from the aortic root to distal branches. Regional labeling follows the Society of Cardiovascular Computed Tomography 18-segment (SCCT-18) model, providing 760 segment-level masks across the cohort. A technical validation is included, in which the nnU-Net framework is trained and evaluated on both the original ASOCA annotations and the MACS-18 re-annotations, with volumetric and topological metrics reported globally and across primary, secondary and tertiary segments. The dataset supports development of automated tools for coronary reconstruction, segment-level stenosis localization, and hemodynamic assessment.",
-      "summary_zh": "",
-      "authors": [
-        "César Acebes",
-        "Abdel Hakim Moustafa",
-        "Maite Garcia",
-        "Adrian Galdran",
-        "Oscar Camara"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "published": "2026-12-31T11:14:22+00:00",
-      "updated": "2026-12-31T11:14:22+00:00",
-      "abs_url": "https://arxiv.org/abs/2612.50256v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50256v1",
-      "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: b26cd26c-e4df-4e0e-8de5-49206ba2b495) | type=insufficient_balance_error | code=insufficient_balance_error"
-    },
-    {
-      "id": "2612.50249v1",
-      "title_en": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
-      "title_zh": "",
-      "summary_en": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions, and adjusts boundaries with classical operators. (2) LLM-Guided Refinement: We design an iterative process that locates which of these three stages fails, and guides the LLM to revise its operators and formulas, while the coefficients are fitted by numerical optimization. (3) Complexity-Regularized Selection: We introduce an objective that balances accuracy against algorithm complexity, measured by the magnitude of its coefficients, and suppresses the formula terms whose accuracy gain cannot outweigh the complexity they add. At inference, the resulting algorithms require neither neural networks nor LLM calls. Remarkably, ReClassic matches or exceeds seven deep networks in Dice on ultrasound, microscopy, and laparoscopic images, while running at 15 to 32 ms per image on a single CPU thread. With one to five annotated images, it surpasses all seven networks on every dataset, and achieves the highest average Dice among all methods. These results suggest that, in the LLM era, classical operators can return as an accurate, transparent, and lightweight solution for medical image segmentation.",
-      "summary_zh": "",
-      "authors": [
-        "Qing Xu",
-        "Zhen Chen"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "published": "2026-12-31T11:07:17+00:00",
-      "updated": "2026-12-31T11:07:17+00:00",
-      "abs_url": "https://arxiv.org/abs/2612.50249v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50249v1",
-      "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 20fbdde8-c266-47aa-926d-271f1f6e6ea7) | type=insufficient_balance_error | code=insufficient_balance_error"
-    },
-    {
-      "id": "2612.50221v1",
-      "title_en": "FloorScape: Rich and Faithful 3D Indoor Scene Generation from Floorplans",
-      "title_zh": "",
-      "summary_en": "Generating 3D indoor scenes from floorplans has potential applications in interior design and embodied simulation. A faithful scene must follow the specified layout while also filling the space with rich, realistic contextual details. Existing approaches struggle to achieve both. Decomposition-based methods, which predict a layout and then generate or retrieve assets to place in it, yield sparse scenes with limited contextual details, while holistic methods, which generate entire scenes directly, struggle to follow complex layouts. A floorplan is only a partial specification of a scene: it specifies the spatial arrangement of annotated architectural elements and furniture, termed layout anchors, while leaving contextual details---surface textures and additional objects---unspecified. These details are central to scene richness and realism, with additional objects varying in number, category, and arrangement. Such content resists explicit enumeration yet follows strong regularities in real data, and is therefore more naturally modeled as a conditional distribution than determined through explicit decisions. This view motivates FloorScape, which formulates floorplan-to-scene generation as conditional 3D generation: a single model learns the distribution of complete 3D scenes given a floorplan, synthesizing layout anchors and contextual details together, while the known top-down correspondence between floorplan and 3D space is built into the conditioning by spatially aligning floorplan features with the generative representation, grounding generation in the specified layout. Experiments demonstrate improved visual quality and richer contextual details, with stronger layout adherence than prior floorplan-conditioned holistic methods.",
-      "summary_zh": "",
-      "authors": [
-        "Liewen Liao",
-        "Luchao Wang",
-        "Yaohua Tang",
-        "Zhi Chen",
-        "Yaoming Wang",
-        "Jin Li",
-        "Wei Lin",
-        "Songan Zhang"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "published": "2026-12-31T10:47:21+00:00",
-      "updated": "2026-12-31T10:47:21+00:00",
-      "abs_url": "https://arxiv.org/abs/2612.50221v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50221v1",
-      "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 20fbdde8-c266-47aa-926d-271f1f6e6ea7) | type=insufficient_balance_error | code=insufficient_balance_error"
-    },
-    {
-      "id": "2612.50210v1",
-      "title_en": "Learn Beyond Shortcuts, Teach With Selectivity: Multi-Omics Privileged Learning for Multitask Precision Oncology in Breast Cancer",
-      "title_zh": "",
-      "summary_en": "Precision oncology in breast cancer relies on molecular profiling, which is costly and slow, whereas pretreatment DCE-MRI is routine yet carries only indirect molecular signals. Learning using privileged information (LUPI) can use paired multi-omics during training to improve DCE-MRI-only prediction, yet prior methods implicitly equate teacher accuracy with teachability. A jointly trained multimodal teacher tends to take shortcuts through a few dominant features, and existing LUPI methods transfer its knowledge indiscriminately, including omics-exclusive signals unrecoverable from DCE-MRI, cross-task interference and patient-specific errors masked by in-sample optimism. We propose Multi-Omics Selective Teaching (MOST), a multitask framework that learns broadly and teaches selectively. A Saliency-Regularized Teacher (SRT) suppresses shortcuts with a saliency-guided consistency loss. An Information-Bottleneck Mixture of Experts (IB-MoE) isolates DCE-MRI-predictable representations and routes them to each endpoint, and cross-fitted Semiparametric Margin-Calibrated Gating (SMG) gates supervision per patient and endpoint using held-out teacher reliability and student-teacher margins. Developed on a multi-centre US trial cohort and tested across six external cohorts from the United States and China, a single MOST student outperformed 14 DCE-MRI-only baselines, raising the six-endpoint mean from 0.663 for state-of-the-art CLAT to 0.793 (pathological complete response AUC 0.830 vs. 0.715; distant recurrence-free survival C-index 0.719 vs. 0.522). SRT raised the student mean from 0.754 to 0.793, random masking that lowered teacher accuracy (mean AUC 0.837 vs. 0.862) still raised it to 0.768, and SMG outperformed in-sample gating (0.793 vs. 0.733). Effective privileged distillation therefore depends on learning broadly and teaching selectively, in addition to teacher accuracy.",
-      "summary_zh": "",
-      "authors": [
-        "Yufeng Jiang",
-        "Mengfan Li",
-        "Ge Ren",
-        "Yuanpeng Zhang",
-        "Fan Zhang",
-        "Qingpei Lai",
-        "Yao Lu",
-        "Tian Li",
-        "Xuan Zheng",
-        "Yong Yin",
-        "Haonan Xiao",
-        "Shuai Mu",
-        "Xinzhi Teng",
-        "Jing Cai"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.LG",
-        "eess.IV"
-      ],
-      "published": "2026-12-31T10:41:02+00:00",
-      "updated": "2026-12-31T10:41:02+00:00",
-      "abs_url": "https://arxiv.org/abs/2612.50210v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50210v1",
-      "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 20fbdde8-c266-47aa-926d-271f1f6e6ea7) | type=insufficient_balance_error | code=insufficient_balance_error"
-    },
-    {
-      "id": "2612.50188v1",
-      "title_en": "CounterGround3D: Probing and Improving 3D LMM Grounding with a Counterfactual Intervention Benchmark",
-      "title_zh": "",
-      "summary_en": "Reliable 3D grounding requires large multimodal models (LMMs) to base their predictions on the visual evidence present in the point cloud. However, existing 3D LMMs tend to be dominated by language priors and dataset-level correlations, while frequently neglecting visual input. We introduce CounterGround3D, a counterfactual intervention benchmark that directly evaluates whether model predictions track controlled interventions in the point cloud. CounterGround3D comprises six types of interventions, namely, recolor, flip, add, remove, replace, and move. Recolor and flip provide original--edited scene pairs with corresponding answers, enabling paired evaluation of sensitivity to answer-critical interventions. The other four object interventions extend the evaluation suite to object existence, identity, and spatial configuration through edited scene accuracy. Recolor and object subsets additionally support invariance evaluation under irrelevant interventions. Leveraging CounterGround3D, we propose m2DPO, a mixed multimodal direct preference optimization framework that employs counterfactual pair as preference supervision and boosts 3D grounding with little catastrophic forgetting. Experiments across multiple 3D LMMs show that CounterGround3D reveals substantial grounding failures that remain hidden under conventional benchmarks, while m2DPO significantly improves 3D grounding capabilities.",
-      "summary_zh": "",
-      "authors": [
-        "Quan Liu",
-        "Weihao Xuan",
-        "Junjue Wang",
-        "Naoto Yokoya",
-        "Ling Shao",
-        "Shijian Lu"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.LG"
-      ],
-      "published": "2026-12-31T10:19:30+00:00",
-      "updated": "2026-12-31T10:19:30+00:00",
-      "abs_url": "https://arxiv.org/abs/2612.50188v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50188v1",
-      "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: e1e75b7f-4151-49d7-b34a-9b911b700c23) | type=insufficient_balance_error | code=insufficient_balance_error"
-    },
-    {
-      "id": "2612.50153v1",
-      "title_en": "The Next Step in 3D Generation Post-Training",
-      "title_zh": "",
-      "summary_en": "Post-training has become an effective approach for aligning generative models with human preferences and task-specific objectives, yet its application to 3D generation remains limited. Existing methods primarily target text-to-3D generation, support only specific model architectures, and rely on insufficiently justified reward and rendering designs, often yielding marginal improvements at substantial training cost. To address these limitations, we introduce Next3DGen, a unified framework that takes the next step in 3D generation post-training by supporting both text-conditioned and image-conditioned generation post-training across single-stage and multi-stage models. We systematically investigate recent efficient RL algorithms and develop a principled reward pipeline based on explicit criteria for 3D generation quality. For image-to-3D generation, Next3DGen applies complementary rewards to the reference-aligned view and its antipodal view, improving unobserved regions while preserving input alignment. For multi-stage generators, we propose tree-structured rollouts that jointly optimize geometry and texture through stage-specific credit assignment. Experiments on text-to-3D and image-to-3D benchmarks show that Next3DGen consistently improves visual quality, condition alignment, and 3D plausibility over pretrained models, substantially outperforms existing post-training methods, while maintaining training efficiency.",
-      "summary_zh": "",
-      "authors": [
-        "Cao Duy",
-        "Hong-Phuc Lai",
-        "Anh Tran",
-        "Phong Nguyen"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.GR",
-        "cs.RO"
-      ],
-      "published": "2026-12-31T09:54:52+00:00",
-      "updated": "2026-12-31T09:54:52+00:00",
-      "abs_url": "https://arxiv.org/abs/2612.50153v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50153v1",
-      "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: e1e75b7f-4151-49d7-b34a-9b911b700c23) | type=insufficient_balance_error | code=insufficient_balance_error"
-    },
-    {
-      "id": "2612.50152v1",
-      "title_en": "Agentic Data Quality Control for Geospatial In-Situ Time Series",
-      "title_zh": "",
-      "summary_en": "Global in-situ sensor networks provide essential observations for environmental modeling and forecasting, yet station records suffer from diverse quality defects requiring careful preprocessing. Here we introduce an unsupervised two-stage detect-and-classify pipeline for automated quality control in geospatial in-situ time series. First, modular and interpretable programmatic detectors flag candidate anomalies. Second, an ensemble of vision-language model agents inspects diagnostic plots and classifies candidates into sensor corruptions, physical extremes, or benign fluctuations in a zero-shot manner. To corroborate their decisions, the agents access station metadata and autonomously query atmospheric reanalysis, hazard-warning, event-catalog, and web-search tools. We evaluate the quality control pipeline across three expert-labeled datasets spanning oceanography and hydrology: (1) global, real-time tide gauges at 1-minute resolution, (2) regional river gauge records at 15-minute resolution, and (3) global, multi-decadal hourly archives of sea level. Evaluated end-to-end against archival and blind expert verdicts, the pipeline achieves 0.71-0.93 F1 and reduces false-positive rates by 87.1%-97.3% at minor true-positive trade-offs. Agents retain 88.0%-98.5% of expert-annotated artifacts. Finally, as a byproduct of outlier classification, the pipeline compiles a database of time-series intervals linked to genuine physical extremes recorded in the respective datasets.",
-      "summary_zh": "",
-      "authors": [
-        "Patrick Ebel",
-        "Oleg Zlydenko",
-        "Amitay Sicherman",
-        "Justin Ginnetti",
-        "Frederik Kratzert",
-        "Grey Nearing",
-        "Gila Loike",
-        "Deborah Cohen",
-        "Shmulik Fronman",
-        "Reuven Sayag",
-        "Avinatan Hassidim",
-        "Yossi Matias",
-        "Martin Gauch"
-      ],
-      "categories": [
-        "cs.CV",
-        "physics.data-an"
-      ],
-      "published": "2026-12-31T09:53:02+00:00",
-      "updated": "2026-12-31T09:53:02+00:00",
-      "abs_url": "https://arxiv.org/abs/2612.50152v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50152v1",
-      "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: e1e75b7f-4151-49d7-b34a-9b911b700c23) | type=insufficient_balance_error | code=insufficient_balance_error"
-    },
-    {
-      "id": "2612.50117v1",
-      "title_en": "What Breaks When Capabilities Compose? Conditioned Counting in Vision-Language Models",
-      "title_zh": "",
-      "summary_en": "Vision-language models (VLMs) excel at individual visual reasoning tasks, yet their reliability under capability composition remains unclear. We investigate conditioned counting, which combines object enumeration with attribute or spatial-relation recognition. We introduce an independence-based interference measure and controlled evaluations of constituent and combined capabilities. Despite perfect unconditioned counting and near-perfect predicate recognition, two of the qualifying VLMs exhibit deficits of up to 48.7 percentage points relative to the independence reference. Spatial relations incur substantial interference in both models, whereas attribute interference varies across architectures. Increasing scene density with matched target-count distributions reveals further degradation and model-dependent error patterns. Explicit enumeration fails to consistently recover performance, with errors arising in the generated object lists rather than solely in arithmetic. Causal activation patching reveals earlier declines in image-token recovery under conditioning, but the magnitude of this shift does not predict interference. These findings expose a gap between individual visual capabilities and their reliable composition, establishing conditioned counting as a controlled testbed for studying compositional failures in VLMs.",
-      "summary_zh": "",
-      "authors": [
-        "Shubham Joshi",
-        "Millie Pant",
-        "Kusum Deep"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "published": "2026-12-31T09:24:52+00:00",
-      "updated": "2026-12-31T09:24:52+00:00",
-      "abs_url": "https://arxiv.org/abs/2612.50117v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50117v1",
-      "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: dd621ec4-94d7-46f9-9455-0a9ca6d41291) | type=insufficient_balance_error | code=insufficient_balance_error"
-    },
-    {
-      "id": "2612.50114v1",
-      "title_en": "When Perspective Becomes Control: Verifying Role-Conditioned Image Generation",
-      "title_zh": "",
-      "summary_en": "Role prompts are increasingly used in image generation as a soft form of control, allowing users to render scenes from perspectives such as a newcomer, visitor, local resident, or urban planner. Unlike explicit controls such as masks, poses, layouts, or object instructions, role prompts do not define a fixed visual target, making their effects difficult to verify. We frame role-conditioned image generation as a verification problem for open-ended semantic controllability and pluralistic visual exploration. Using preliminary urban-scene examples across multiple roles and models, we show that role prompts may materialise through foreground embodiment, local salience, spatial emphasis, demographic cues, occupational proxies, or broader scene reconstruction, while caption-level descriptions often collapse these differences into generic summaries. We propose an evaluation lens based on emergence, consistency, recoverability, and semantic appropriateness, arguing that such generation requires both computational analysis and interpretive engagement with humanities and social sciences.",
-      "summary_zh": "",
-      "authors": [
-        "Hyunsuk Chung",
-        "Soyeon Caren Han",
-        "Kyungreem Han",
-        "Sang-Wook Yi"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "published": "2026-12-31T09:20:19+00:00",
-      "updated": "2026-12-31T09:20:19+00:00",
-      "abs_url": "https://arxiv.org/abs/2612.50114v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50114v1",
-      "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: dd621ec4-94d7-46f9-9455-0a9ca6d41291) | type=insufficient_balance_error | code=insufficient_balance_error"
-    },
-    {
-      "id": "2612.50111v1",
-      "title_en": "Bokeh Effect Rendering with Deep Learning on Smartphone GPUs: Mobile AI 2026 Challenge Report",
-      "title_zh": "",
-      "summary_en": "Due to the limitations of compact optical systems in mobile cameras, the generation of pronounced Bokeh effects is inherently constrained on mobile devices, thus various computational photography based approaches are used to mimic this effect. This creates a need for efficient deep learning models that are not only performant but can also be deployed on constrained mobile hardware. In this Mobile AI challenge, we address this problem and propose the participants to design fast solutions that can produce shallow depth-of-field photos while running on popular smartphone GPUs from Qualcomm and Arm. For this, the participants were provided with a large-scale EBB! bokeh dataset consisting of 5K shallow / wide depth-of-field image pairs captured using the Canon 7D DSLR camera. The runtime of all models was evaluated on the Snapdragon 8 Elite Gen 5 and Dimensity 9500 chipsets with the Adreno and Mali GPUs, respectively. Top solution proposed in this challenge is able to add pronounced bokeh effect for 1024x1024 px images on both platforms under 50 milliseconds. A comprehensive description of the models developed in the challenge is provided in this paper.",
-      "summary_zh": "",
-      "authors": [
-        "Andrey Ignatov",
-        "Georgy Perevozchikov",
-        "Radu Timofte",
-        "Biao Wu",
-        "Yaowei Guo",
-        "Si Gao",
-        "Shaoli Liu",
-        "Chengjian Zheng",
-        "Diankai Zhang",
-        "Ning Wang",
-        "Kang Chen",
-        "Shijun Yan",
-        "Aiwen Jiang",
-        "Zhifeng Wang",
-        "Qiuhai Yan",
-        "Sunzhe Yang"
-      ],
-      "categories": [
-        "cs.CV"
-      ],
-      "published": "2026-12-31T09:19:20+00:00",
-      "updated": "2026-12-31T09:19:20+00:00",
-      "abs_url": "https://arxiv.org/abs/2612.50111v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50111v1",
-      "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: dd621ec4-94d7-46f9-9455-0a9ca6d41291) | type=insufficient_balance_error | code=insufficient_balance_error"
-    },
-    {
-      "id": "2612.50103v1",
-      "title_en": "Real-Time Video Super-Resolution on Smartphone GPUs: Mobile AI 2026 Challenge Report",
-      "title_zh": "",
-      "summary_en": "Video super-resolution is a popular computer vision problem with a wide range of applications on mobile devices driven by the rapid proliferation of video communication and streaming services. This creates a need for efficient deep learning-based models that are not only performant but can also be deployed on constrained mobile hardware. In this Mobile AI challenge, we address this problem and propose the participants to design fast solutions that can perform real-time video upsampling to HD resolution while running on popular mobile GPUs from Qualcomm and Arm. For this, the participants were provided with the REDS dataset and trained models to do an efficient 4X video upscaling. The runtime of all models was evaluated on the Snapdragon 8 Elite Gen 5 and Dimensity 9500 chipsets with the Adreno and Mali GPUs, respectively. Top solutions proposed in this challenge are able to perform high-quality video upsampling at up to 60 FPS on both platforms while reaching a PSNR score of over 28 dB. A comprehensive description of the models developed in the challenge is provided in this paper.",
-      "summary_zh": "",
-      "authors": [
-        "Andrey Ignatov",
-        "Georgy Perevozchikov",
-        "Radu Timofte",
-        "Kailing Tang",
-        "Liwen Zhang",
-        "Zhe Xu",
-        "Zhipei Lei",
-        "Minjian Zhang",
-        "Dingyong Gou",
-        "Yanlin Wu",
-        "Cong Li",
-        "Xiaohui Cui",
-        "Diankai Zhang",
-        "Biao Wu",
-        "Shaoli Liu",
-        "Si Gao",
-        "Chengjian Zheng",
-        "Ning Wang",
-        "Siyue Teng",
-        "Yuxuan Jiang",
-        "Fan Zhang",
-        "David Bull"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.AI"
-      ],
-      "published": "2026-12-31T09:11:24+00:00",
-      "updated": "2026-12-31T09:11:24+00:00",
-      "abs_url": "https://arxiv.org/abs/2612.50103v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50103v1",
-      "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 2c0b4ec2-b7d2-40c2-8f49-ce8855fe9346) | type=insufficient_balance_error | code=insufficient_balance_error"
-    },
-    {
-      "id": "2612.50087v1",
-      "title_en": "UniFlow-IAD: A Unified Multimodal Model for Industrial Anomaly Detection, Grounding, and Generation",
-      "title_zh": "",
-      "summary_en": "A scratch interrupts the grain of wood. Finding the scratch and repairing it both require knowing how the grain should continue; deciding whether and where to intervene requires semantic understanding of the part. We connect both capabilities inside UniFlow-IAD, a single permanently merged pixel-flow model adapted on SenseNova-U1.5-8B-MoT strictly from public source categories with no target-domain training images or test-time weight switching. For inspection, we ask the generator to repair and to preserve the same noisy image given identical normal references; the pixelwise distance between its one-step predictions yields a symmetric counterfactual generative flow (CGF) map before any edit is made. For editing, the understanding branch interprets the request, grounds defects, and gates localized multi-step flow trajectories without modifying unrelated regions. Across four held-out industrial benchmarks, one model reaches 79.48% four-suite macro I-AUROC without external encoders (with frozen DINOv2-L, gated fusion reaches 82.28% I-AUROC and additive fusion achieves 36.20% P-AP), leads target-free defect synthesis on MVTec U-13 and VisA All-12, tops MMAD-BBox (32.96% ACC@0.5) while preserving MMAD-MCQ 4K (77.12%), ties 13B interactive routing (94.33%) with 0/224 false edits, and achieves selective multi-defect repair (+11.24 pp vs. shifted masks, 97.25% non-target retention). Project page: https://chihaya-anon-chan.github.io/UniFlow-IAD/",
-      "summary_zh": "",
-      "authors": [
-        "Haoyu Zheng",
-        "Jiaqi Zhu",
-        "Wenqiao Zhang",
-        "Juncheng Li",
-        "Jun Xiao",
-        "Yueting Zhuang"
-      ],
-      "categories": [
-        "cs.CV",
-        "cs.AI",
-        "cs.LG"
-      ],
-      "published": "2026-12-31T08:58:53+00:00",
-      "updated": "2026-12-31T08:58:53+00:00",
-      "abs_url": "https://arxiv.org/abs/2612.50087v1",
-      "pdf_url": "https://arxiv.org/pdf/2612.50087v1",
-      "translation_status": "translation_error",
-      "translation_error": "HTTP 402 | Insufficient Balance (request_id: 2c0b4ec2-b7d2-40c2-8f49-ce8855fe9346) | type=insufficient_balance_error | code=insufficient_balance_error"
+      "translation_error": "HTTP 402 | Insufficient Balance (request_id: ed8bd484-8d1e-4f45-8e05-70e2ac54444f) | type=insufficient_balance_error | code=insufficient_balance_error"
     }
   ],
-  "last_updated": "2027-01-01T04:25:33.987637+00:00",
+  "last_updated": "2027-01-02T03:56:17.576300+00:00",
   "last_error": null,
   "config": {
     "category": "cs.CV",
